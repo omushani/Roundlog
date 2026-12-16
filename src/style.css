@@ -1,0 +1,43 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f6f7fa; color:#18243b; font:16px/1.45 "Segoe UI",sans-serif }
+header,.heading,nav,footer { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap }
+header { background:white; padding:18px 7%; border-bottom:1px solid #dee3ec }
+header strong { font-size:22px; letter-spacing:-1px }
+i { background:#5042dc; color:white; padding:1px 8px 4px; border-radius:10px; font-style:normal }
+main { width:min(1100px,90%); margin:42px auto }
+h1 { font-size:clamp(30px,4vw,44px); letter-spacing:-1.6px; margin:0 }
+aside { margin:24px 0; padding:30px; background:radial-gradient(circle at 90% 160%,#6255ce 0 21%,#5146b3 21% 29%,transparent 29%),#262655; color:white; border-radius:20px; overflow-wrap:anywhere }
+small { color:#c1c4ff; font-weight:700; letter-spacing:1.4px }
+h2 { margin:10px 0 4px; font-size:26px }
+button,input,select { font:inherit; padding:10px 14px; border-radius:10px; border:1px solid #dce1eb; background:white; color:inherit }
+button { cursor:pointer; font-size:14px; font-weight:600 }
+button:hover { border-color:#5144dc }
+button:disabled { opacity:.6; cursor:wait }
+.primary,button[aria-pressed=true] { background:#5042dc; color:white; border-color:transparent }
+nav { justify-content:flex-start; margin:26px 0 16px }
+nav input { margin-left:auto }
+b { margin-left:6px; opacity:.78 }
+section { background:white; border:1px solid #e0e5ed; border-radius:16px; padding:14px 24px }
+article { display:grid; grid-template-columns: 1.2fr .65fr 1.2fr auto; align-items:center; gap:18px; padding:21px 0; overflow-wrap:anywhere }
+article+article { border-top:1px solid #e6e9ef }
+p,header span { color:#596781; font-size:14px; margin:4px 0 }
+.tag { width:fit-content; padding:5px 12px; border-radius:20px; font-size:13px; font-weight:600; background:#edf0f5 }
+.Applied { color:#2452a0; background:#e4eeff }
+.Interview { color:#8c4c0b; background:#fff1cf }
+.Offer { color:#086744; background:#d5f6e9 }
+.delete { border:none; color:#a62f42 }
+dialog { width:min(430px,94%); border:0; border-radius:20px; padding:26px; color:inherit }
+dialog::backdrop { background:#11162a88 }
+label { display:block; margin:12px 0; text-transform:capitalize }
+label input,select { display:block; width:100%; margin-top:4px }
+footer { margin-top:22px }
+[role=alert] { color:#a62f42 }
+@media(max-width:760px) {
+  article { grid-template-columns:minmax(0,1fr) auto; gap:12px }
+  nav input { width:100% }
+  section { padding:8px 14px }
+  header span { display:none }
+  main { margin-top:24px }
+  article button { padding:8px }
+}
+
